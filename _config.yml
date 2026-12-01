@@ -16,11 +16,11 @@ timezone: America/New_York
 
 title: 'ChrisPham' # the main title
 
-tagline: My notes from CTFs and security labs # it will display as the subtitle
+tagline: Security research, CTF write-ups, and lab notes # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  I'm Chris, a CS student at UCF. This is where I keep my write-ups for Hack The Box, picoCTF
-  and OverTheWire, notes from my home lab, and some beginner guides.
+  Chris Pham, junior security researcher and CS student at UCF. Write-ups for Hack The Box,
+  picoCTF and OverTheWire, home lab notes, and vulnerability disclosures.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.

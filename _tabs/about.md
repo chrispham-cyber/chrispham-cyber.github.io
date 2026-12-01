@@ -4,31 +4,39 @@ icon: fas fa-info-circle
 order: 5
 ---
 
-Hi, I'm Chris Pham. I'm a Computer Science student at the University of Central Florida, and I'm mostly interested in blue-team security like detection, incident response and forensics. I'm also on the CCDC and NCAE teams at UCF.
+Chris Pham is a Computer Science student at the University of Central Florida and a junior security researcher. He reviews open-source AI/ML tools, MCP servers, and code generators for security bugs and reports them privately to maintainers. He is also on UCF's CCDC and NCAE teams.
 
-I use this blog as my notebook. When I finish a Hack The Box machine, a Sherlock, or a picoCTF challenge, I write down how I solved it so I can come back to it later. If it helps someone else who is just starting out, even better. There are also a few beginner posts about networking, operating systems and setting up a home lab.
+This blog holds his write-ups for Hack The Box machines and Sherlocks, picoCTF, and OverTheWire, plus notes from his home lab. His resume is on the [Docs](/docs/) page.
 
-My resume is on the [Docs](/docs/) page.
+### Vulnerability disclosures
 
-### What I'm doing right now
+- **CVE-2026-130319**, [Velociraptor](https://docs.velociraptor.app/announcements/advisories/cve-2026-130319/): missing authorization check in the `netstat()` VQL plugin (CWE-862)
+- **GHSA-gpfp-xjq7-64hv** (High), ssh-mcp: command approval bypass via `split --filter` (CWE-863)
+- **GHSA-j7qm-5jvr-886f** (High), Flowfile: sandbox bypass to RCE through pickle deserialization (CWE-502)
+- **GHSA-vg6j-22r4-h39g** (High), xsdata: code injection in generated Python code (CWE-94)
+- **GHSA-x97g-5v53-g5cq** (High), mcp-shell-server: safe PATH ignored when spawning commands (CWE-426)
+- **GHSA-jg65-7rr2-w5r2** (Moderate), go-swagger: code injection in generated CLI code (CWE-94)
+- **GHSA-7f7v-prxh-g9m9** (Moderate), scalar_api_reference: XSS via unescaped inline script config (CWE-79)
+- **GHSA-5v9w-pf6p-4j65** (Moderate), mongodb-lens: read-only mode bypass via `$out`/`$merge` (CWE-184)
 
-- Taking classes at UCF (Security in Computing, Computer Logic & Organization, Discrete Structures, CS I).
-- Working a small contract job on Upwork where I review spam reports for an email provider. I check the email headers (SPF, DKIM, DMARC), find where the email came from, and log each case.
-- Practicing DFIR on CyberDefenders, HTB Sherlocks and Blue Team Labs Online.
+### Current work
 
-### Things I've built
+- **Email Spam Analyst** (contract, Upwork): reviews customer spam reports for an email service provider. Checks SPF, DKIM, and DMARC, traces the sending IP and provider, and logs each case under a written procedure.
+- Coursework at UCF: Security in Computing, Computer Logic & Organization, Discrete Structures, Computer Science I.
+- DFIR practice on CyberDefenders, HTB Sherlocks, and Blue Team Labs Online.
 
-- [Home SOC Lab](https://github.com/chrispham-cyber/home-soc-lab): Wazuh, Sysmon and Suricata on three VMs. I attack the Windows machine from Kali and check what gets caught. When the default rules missed something, I wrote my own rule.
-- [InjectBench](https://github.com/chrispham-cyber/injectbench): a small project where I test prompt injection attacks against local LLMs (through Ollama) to see how often they leak a secret.
-- Second Look: a scam checker I'm building for older people. You paste a text or upload a screenshot or PDF and it tells you if it looks like a scam.
-- [Log Triage Tool](https://github.com/chrispham-cyber/log-triage-tool) and [Phish Triage](https://github.com/chrispham-cyber/phish-triage): two small Python scripts, one for SSH brute force in auth logs and one for checking phishing emails.
-- [KeyLogger](/posts/keylogger/): an older Python project I made to learn how keyloggers work and how they get detected.
+### Projects
+
+- [Home SOC Lab](https://github.com/chrispham-cyber/home-soc-lab): Wazuh, Sysmon, and Suricata on three VMs. Ran 8 MITRE ATT&CK techniques from Kali and confirmed alerts for all 8, with a custom Wazuh rule where the default rules missed.
+- [Second Look](https://github.com/chrispham-cyber/secondlook): scam checker for texts, screenshots, and documents. Combines an LLM, link checks, rules, and a trained classifier, with a sandboxed upload gate.
+- [InjectBench](https://github.com/chrispham-cyber/injectbench): small benchmark of prompt-injection leaks on local LLMs through Ollama.
+- [Log Triage Tool](https://github.com/chrispham-cyber/log-triage-tool) and [Phish Triage](https://github.com/chrispham-cyber/phish-triage): Python tools for SSH brute force in auth logs and for checking phishing emails.
 
 ### Competitions
 
 🏆  1st Place, FlagOps INIT @ FIU 2025
 
-🥈  2nd Place, Waymo's ShellHacks (300+ teams)
+🥈  2nd Place, ShellHacks by Waymo (300+ teams)
 
 🥉  3rd Place, Lockdown UBNETDEF 2026
 
@@ -36,7 +44,7 @@ My resume is on the [Docs](/docs/) page.
 
 🥉  3rd Place, Hack The Flag SFISSA 2024
 
-This fall I also competed in HPCC4, Lockdown V20 and the WRCCDC Invitational with the UCF teams.
+Also competed with the UCF teams in HPCC4, Lockdown V20, and the WRCCDC Invitational (fall 2026).
 
 ### Certifications
 
@@ -48,8 +56,6 @@ CodePath Intermediate Cybersecurity, 2024: [credential 219886](https://drive.goo
 
 Google Cybersecurity Professional Certificate, 2023: [credential VG2VAD3AJEEX](https://drive.google.com/file/d/1FygBvxLnTAVakfteoXvAEF7CVVuZtYFs/view?usp=sharing)
 
-Miami Dade College, Associate in Science in Cybersecurity: [diploma](https://drive.google.com/file/d/17JDRAnqEfhfZ75Qxp4g5wmfq4viUQ0Sq/view?usp=sharing) (Dean's List 2024)
-
 ### Contact
 
-You can find me on [GitHub](https://github.com/chrispham-cyber) and [LinkedIn](https://www.linkedin.com/in/chrispham9).
+[GitHub](https://github.com/chrispham-cyber) · [LinkedIn](https://www.linkedin.com/in/chrispham9) · phnthanh2209@gmail.com
