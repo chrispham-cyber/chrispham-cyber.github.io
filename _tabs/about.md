@@ -36,15 +36,17 @@ This blog holds his write-ups for Hack The Box machines and Sherlocks, picoCTF, 
 
 🏆  1st Place, FlagOps INIT @ FIU 2025
 
+🏆  1st Place, UBNetDef Lockdown V20 2026 (UCF Team03)
+
 🥈  2nd Place, ShellHacks by Waymo (300+ teams)
 
-🥉  3rd Place, Lockdown UBNETDEF 2026
+🥉  3rd Place, UBNetDef Lockdown v19 2026
 
 🥉  3rd Place, HackMiami XII 2025
 
 🥉  3rd Place, Hack The Flag SFISSA 2024
 
-Also competed with the UCF teams in HPCC4, Lockdown V20, and the WRCCDC Invitational (fall 2026).
+Also competed with the UCF teams in HPCC4 and the WRCCDC Invitational (fall 2026).
 
 ### Certifications
 

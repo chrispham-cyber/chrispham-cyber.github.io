@@ -78,10 +78,10 @@ Private disclosure to maintainers, October 2026 to present. 1 CVE and 7 publishe
 ## Competitions and Teams
 
 - Member of the CCDC and NCAE teams at UCF
-- 1st place, FlagOps INIT @ FIU
+- 1st place, FlagOps INIT @ FIU and UBNetDef Lockdown V20 (UCF Team03)
 - 2nd place, ShellHacks by Waymo (300+ teams)
-- 3rd place, HackMiami XII, SFISSA CTF, and Lockdown UBNETDEF 2026
-- Also competed in HPCC4, Lockdown V20, and WRCCDC Invitational (fall 2026)
+- 3rd place, HackMiami XII, SFISSA CTF, and UBNetDef Lockdown v19
+- Also competed in HPCC4 and the WRCCDC Invitational (fall 2026)
 
 ## Labs and Practice
 
