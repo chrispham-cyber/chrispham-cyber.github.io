@@ -10,10 +10,12 @@ This blog holds his write-ups for Hack The Box machines and Sherlocks, picoCTF, 
 
 ### Vulnerability disclosures
 
-- **CVE-2026-130319**, [Velociraptor](https://docs.velociraptor.app/announcements/advisories/cve-2026-130319/): missing authorization check in the `netstat()` VQL plugin (CWE-862)
+- **CVE-2026-130319**, [Velociraptor](https://docs.velociraptor.app/announcements/advisories/v0.77/cve-2026-130319/): missing authorization check in the `netstat()` VQL plugin (CWE-863)
 - **GHSA-gpfp-xjq7-64hv** (High), ssh-mcp: command approval bypass via `split --filter` (CWE-863)
 - **GHSA-j7qm-5jvr-886f** (High), Flowfile: sandbox bypass to RCE through pickle deserialization (CWE-502)
 - **GHSA-vg6j-22r4-h39g** (High), xsdata: code injection in generated Python code (CWE-94)
+- **GHSA-49m3-3jpr-xf5w** (High), yii2-starter-kit: a backend manager could assign itself the administrator role (CWE-269)
+- **GHSA-cxxh-9rrg-vwp2** (High), jarvis-registry: SSRF through registered MCP server and agent URLs (CWE-918)
 - **GHSA-x97g-5v53-g5cq** (High), mcp-shell-server: safe PATH ignored when spawning commands (CWE-426)
 - **GHSA-jg65-7rr2-w5r2** (Moderate), go-swagger: code injection in generated CLI code (CWE-94)
 - **GHSA-7f7v-prxh-g9m9** (Moderate), scalar_api_reference: XSS via unescaped inline script config (CWE-79)
